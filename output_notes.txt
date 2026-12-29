@@ -1,0 +1,9 @@
+File: notes.txt
+Line count: 5
+Word count: 43
+Five most common words:
+the: 6
+library: 2
+beside: 2
+river: 2
+and: 2
